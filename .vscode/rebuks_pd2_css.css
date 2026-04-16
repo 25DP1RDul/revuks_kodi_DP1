@@ -1,8 +1,11 @@
 body{
-    margin: 1% 2% 5% 2%;
     background-color: #191919;
     font-family: 'Segoe UI', Tahoma, sans-serif;
 }
+/**/
+
+
+
 header{
     color: #191919;
     display: flex;
@@ -10,21 +13,38 @@ header{
     justify-content: space-between;
     padding: 1% 2% 1% 2%;
     border: 2px solid #3A6EA5;
-    background-color: #E6E8E6
+    background-color: #E6E8E6;
+    margin: 0% 0% 0% 0%;
+}
+.pages a{
+    height: 0px;
+    text-decoration: none;
+    color: #191919;
 }
 .pages{
     display: flex;
     padding-right: 10%;
 }
 .pages_2{
-    padding-left: 50px;
+    margin-right: 50px;
+    margin-top: -10%;
 }
+.pages_2:hover{
+    background-color: #1919192d;
+    border: 0px#191919;
+    border-radius: 10%;
+}
+/**/
+
+
+
 nav{
     background-image: linear-gradient(rgba(25, 25, 25, 0.227), rgba(25, 25, 25, 0.247)), url("https://selfservicelaundry.gr/en/wp-content/uploads/2021/08/1608.jpg");
     background-size: 100% 100%;
     height: 300px;
-    
-    background-color: #E6E8E6
+    margin: 0% 2% 0% 2%;
+    background-color: #E6E8E6;
+    border: 2px solid #3A6EA5;
 
 }
 .hero_text{
@@ -35,14 +55,28 @@ nav{
     padding-top: 2%;
     font-size: 120%
 }
+/**/
+
+
+
+button:hover{
+    background-color: #BB7E8C;
+}
 button{
     padding: 0.5%;
+    width: 95px;
+    height: 40px;
 }
+/**/
+
+
+
 main{
     border: 2px solid #3A6EA5;
     padding-left: 3%;
     padding-right: 3%;
-    background-color: #E6E8E6
+    background-color: #E6E8E6;
+    margin: 0% 2% 0% 2%;
 }
 .linija{
     text-align: center;
@@ -55,28 +89,63 @@ main{
     display: flex;
     flex-direction: column;
     text-align: center;
+    border: 1px solid #191919;
+    
+}
+.products_taisne img{
+    border-bottom: 1px solid #191919;
+}
 
+.products_taisne a{
+    text-decoration: none;
+    color: #191919;
 }
 .products_taisne{
     display: flex;
     justify-content: space-between;
+    padding-bottom: 5%;
 }
+.cena{
+    display: flex;
+    justify-content: center;    
+}
+.cena h4{
+    padding-right: 2%;
+    margin-top: 5%;
+    text-decoration: line-through;
+}
+.products:hover{
+    margin-top: -1%;
+    margin-bottom: 1%;
+}
+/**/
+
+
+
 section{
     border: 2px solid #3A6EA5;
     background-color: #E6E8E6;
     padding-left: 3%;
     padding-right: 3%;
+    margin: 0% 2% 0% 2%;
 }
+/**/
+
+
+
 footer{
     border: 2px  solid #3A6EA5;
     padding-left: 3%;
     padding-right: 3%;
-    background-color: #e6e8e6cb
+    background-color: #e6e8e6cb;
+    
 }
 .foot{
     display: flex;
     justify-content: space-between;
 }
-#foot_numurs{
-    margin-top: -1%;
-}
+/**/
+
+
+
+
